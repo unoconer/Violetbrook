@@ -83,14 +83,14 @@ export default {
 
   /** MEDIA — self-hosted, people-free imagery in src/assets/media/. */
   media: {
-    // Slow-zoom photo hero (no verified Chicago video matched the brand).
-    // Pexels photo 34506537 — Chicago skyline at sunset from Lake Michigan (Pexels License)
-    heroVideo: { webm: null, mp4: null, poster: '/assets/media/hero.webp' },
+    // Pexels video 36873928 — a clear spring creek over stones in sunlit woodland (Pexels License), 6 s loop, people-free.
+    // Location not stated on Pexels: used as woodland-brook mood, not as a picture of Lincolnshire.
+    heroVideo: { webm: null, mp4: '/assets/media/hero.mp4', poster: '/assets/media/hero-poster.webp' },
     // Stock photos from Pexels (Pexels License), no identifiable people — sources in docs/MEDIA.md
     images: {
-      prairie: { src: '/assets/media/prairie.webp', pos: '50% 60%', alt: 'Tall prairie grass glowing at sunset' },
-      skyline: { src: '/assets/media/skyline.webp', pos: '55% 50%', alt: 'Chicago skyline across Lake Michigan' },
-      grass: { src: '/assets/media/grass.webp', pos: '55% 50%', alt: 'Prairie grass silhouetted against an evening sky' },
+      brook: { src: '/assets/media/brook.webp', pos: '50% 60%', alt: 'A quiet river bend through green summer woodland' },
+      violets: { src: '/assets/media/violets.webp', pos: '50% 45%', alt: 'Wild purple violets blooming among last year’s leaves' },
+      woods: { src: '/assets/media/woods.webp', pos: '50% 50%', alt: 'A calm river between autumn trees' },
     },
   },
 };

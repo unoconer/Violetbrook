@@ -6,7 +6,9 @@ compressed for the web. **None of the images show identifiable people.**
 
 | Slot | File | Source |
 |---|---|---|
-| Hero (slow-zoom still) | `hero.webp` | [Pexels photo 34506537](https://www.pexels.com/photo/chicago-skyline-at-sunset-from-lake-michigan-34506537/): Chicago skyline at sunset from Lake Michigan |
-| `prairie` (How it works) | `prairie.webp` | [Pexels photo 1237119](https://www.pexels.com/photo/brown-and-green-grass-field-during-sunset-1237119/): grass field at sunset |
-| `skyline` (About) | `skyline.webp` | [Pexels photo 26821800](https://www.pexels.com/photo/a-view-of-the-chicago-skyline-from-the-water-26821800/): Chicago skyline from the water |
-| `grass` (call-to-action background) | `grass.webp` | [Pexels photo 30876518](https://www.pexels.com/photo/sunset-through-the-grass-in-a-tranquil-field-30876518/): grass silhouetted at sunset |
+| Hero (looping video) | `hero.mp4`, `hero-poster.webp` | [Pexels video 36873928](https://www.pexels.com/video/serene-forest-creek-in-springtime-36873928/): clear spring creek over stones in sunlit woodland. 6 s loop, 1280 px, no audio. Location not stated by Pexels |
+| `brook` (How it works) | `brook.webp` | [Pexels photo 38783521](https://www.pexels.com/photo/serene-river-bend-in-lush-summer-forest-38783521/): river bend in summer forest |
+| `violets` (About) | `violets.webp` | [Pexels photo 36839434](https://www.pexels.com/photo/close-up-of-vivid-purple-wild-violets-in-bloom-36839434/): wild purple violets in bloom |
+| `woods` (call-to-action background) | `woods.webp` | [Pexels photo 5568592](https://www.pexels.com/photo/river-between-autumn-trees-under-cloudy-sky-5568592/): river between autumn trees |
+
+No Pexels media verified as Lincolnshire or the Des Plaines River was found; the site never labels these as local scenes. Swap in your own office or local photos any time.

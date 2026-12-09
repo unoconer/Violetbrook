@@ -45,7 +45,7 @@ plus `/thank-you/` and `404.html`.
 ## Design
 
 - **Palette:** twilight indigo `#1F2233`, wild violet `#5A4FA0` (links, kickers), spring leaf `#93B873` (buttons, dark text), new-leaf green `#A9CB8B`, pale violet `#C9BFF2`, cream `#F9F8F5`
-- **Type:** Rasa (display) and Atkinson Hyperlegible Next (text), both self-hosted
+- **Type:** Rasa (display) and Noto Sans (text), both self-hosted
 - **Logo:** a rounded tile with a wild violet, Illinois's state flower, above a running brook (`src/brand.mjs`)
 - **Hero:** muted looping nature video (see `docs/MEDIA.md`), poster image on phones
 

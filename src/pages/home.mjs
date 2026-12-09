@@ -28,7 +28,7 @@ export default {
   path: '/',
   title: 'Violetbrook | Solo & Self-Directed 401(k) Support in Lincolnshire, IL',
   description:
-    'Violetbrook helps Lincolnshire and Lake County business owners with Solo and self-directed 401(k) plans: plan setup, records and valuations, Form 5500-EZ preparation and year-round support. Office on N Mendell St.',
+    'Violetbrook helps Lincolnshire and Lake County business owners with Solo and self-directed 401(k) plans: plan setup, records and valuations, Form 5500-EZ preparation and year-round support. Office visits by appointment on Parkway Drive.',
   schema: [
     faqSchema(faqs),
     ...SERVICES.map((s) => ({

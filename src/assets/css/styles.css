@@ -5,7 +5,7 @@
    ========================================================================== */
 
 @font-face { font-family: "Rasa"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/rasa-var.woff2") format("woff2"); }
-@font-face { font-family: "Atkinson Hyperlegible Next"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/atkinson-next-var.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/noto-sans-var.woff2") format("woff2"); }
 @font-face { font-family: "Display Fallback"; src: local("Georgia"); size-adjust: 98%; ascent-override: 94%; descent-override: 27%; }
 @font-face { font-family: "Text Fallback"; src: local("Arial"); size-adjust: 102%; ascent-override: 96%; descent-override: 25%; }
 
@@ -32,7 +32,7 @@
   --on-dark-line: rgba(255, 255, 255, .12);
 
   --serif: "Rasa", "Display Fallback", Georgia, serif;
-  --sans: "Atkinson Hyperlegible Next", "Text Fallback", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --sans: "Noto Sans", "Text Fallback", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
 
   --r-xl: 14px; --r-lg: 10px; --r: 8px; --r-sm: 6px;
   --shadow-sm: 0 1px 2px rgba(38, 48, 42, .05), 0 6px 16px -8px rgba(38, 48, 42, .14);
@@ -688,7 +688,7 @@ h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.015em; }
 /* hero */
 .hero__inner { grid-template-columns: 1.3fr .7fr; }
 .hero h1 { max-width: 13ch; }
-.hero__bg::after { background: linear-gradient(90deg, rgba(24, 26, 40, .86) 0%, rgba(24, 26, 40, .55) 55%, rgba(24, 26, 40, .12) 100%), linear-gradient(0deg, rgba(24, 26, 40, .4), transparent 40%); }
+.hero__bg::after { background: linear-gradient(90deg, rgba(24, 26, 40, .92) 0%, rgba(24, 26, 40, .74) 55%, rgba(24, 26, 40, .38) 100%), linear-gradient(0deg, rgba(24, 26, 40, .45), transparent 40%); }
 .ledger-card { background: var(--paper); color: var(--text); border-radius: var(--r-xl); padding: 1.6rem 1.6rem 1.3rem; box-shadow: var(--shadow-lg); border-top: 4px solid var(--orange); }
 .ledger-card__k { margin: 0 0 .6rem; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--bay); }
 .ledger-card ul { list-style: none; margin: 0; padding: 0; }
@@ -802,5 +802,5 @@ h1, h2, h3, .h3 { font-weight: 700 !important; letter-spacing: -.005em; }
 .nw { white-space: nowrap; }
 @media (min-width: 981px) { .hero h1 { max-width: 16ch; } }
 @media (min-width: 1000px) { .hours td, .hours th { white-space: nowrap; } }
-@media (max-width: 760px) { .hero__bg::after { background: linear-gradient(180deg, rgba(24, 26, 40, .72) 0%, rgba(24, 26, 40, .78) 60%, rgba(24, 26, 40, .6) 100%); } }
+@media (max-width: 760px) { .hero__bg::after { background: linear-gradient(180deg, rgba(24, 26, 40, .8) 0%, rgba(24, 26, 40, .84) 60%, rgba(24, 26, 40, .6) 100%); } }
 @media (min-width: 981px) { .hero h1 { max-width: 20ch; } }
