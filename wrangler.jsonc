@@ -4,6 +4,8 @@
 {
   "name": "violetbrook",
   "compatibility_date": "2025-11-01",
+  "workers_dev": true, // serve at violetbrook.<account>.workers.dev
+  "preview_urls": true,
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page",
